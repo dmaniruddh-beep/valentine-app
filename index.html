@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Will you be my Valentine?</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="scene">
+      <main class="center">
+        <div id="card" class="card" role="dialog" aria-labelledby="q">
+          <h1 id="q">Will you be my Valentine?</h1>
+          <p class="subtitle">You're my favorite person ❤️</p>
+          <div class="buttons">
+            <button id="yesBtn" class="btn yes">Yes</button>
+            <button id="noBtn" class="btn no">No</button>
+          </div>
+        </div>
+      </main>
+
+      <div id="celebration" class="celebration hidden" aria-hidden="true">
+        <div class="celebration-content">
+          <h2>Yes! 💖</h2>
+          <p>You made my day - I love you.</p>
+          <img id="celebrateGif" src="https://media.giphy.com/media/l0MYEqEzwMWFCg8rm/giphy.gif" alt="Celebration GIF" class="celebrate-gif">
+          <!-- Personal image: save your uploaded image to assets/personal.jpg to display here -->
+          <img id="personalImg" src="assets/personal.png" alt="Us" class="personal-img hidden">
+          <div id="typedMessage" class="typed-msg" aria-live="polite"></div>
+          <div class="celebration-actions">
+            <button id="againBtn" class="btn yes">Play again</button>
+          </div>
+        </div>
+      </div>
+
+      <canvas id="confetti-canvas"></canvas>
+    </div>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
